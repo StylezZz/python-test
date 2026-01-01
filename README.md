@@ -64,13 +64,13 @@ playwright install chromium
 
 ```bash
 # Modo desarrollo (con auto-reload)
-python main.py
+python run.py
 
 # O usando uvicorn directamente
-uvicorn main:app --reload --host 0.0.0.0 --port 8000
+uvicorn api.main:app --reload --host 0.0.0.0 --port 8000
 
 # Modo producción
-gunicorn main:app --workers 4 --worker-class uvicorn.workers.UvicornWorker --bind 0.0.0.0:8000
+gunicorn api.main:app --workers 4 --worker-class uvicorn.workers.UvicornWorker --bind 0.0.0.0:8000
 ```
 
 El servidor estará disponible en: `http://localhost:8000`
@@ -334,16 +334,24 @@ api_key: demo-api-key-12345
 
 ```
 python-test/
-├── main.py                          # Servidor FastAPI principal
-├── models.py                        # Modelos Pydantic
-├── auth.py                          # Sistema de autenticación
-├── rate_limiter.py                  # Rate limiting
-├── scrapper_ofac.py                 # Scraper de OFAC
-├── scrapper_offshore.py             # Scraper de Offshore Leaks
-├── scrapper_world_bank.py           # Scraper de World Bank
+├── api/                             # Módulo API
+│   ├── __init__.py
+│   ├── main.py                      # Servidor FastAPI principal
+│   ├── models.py                    # Modelos Pydantic
+│   ├── auth.py                      # Sistema de autenticación
+│   └── rate_limiter.py              # Rate limiting
+├── scrapers/                        # Módulo de scrapers
+│   ├── __init__.py
+│   ├── scrapper_ofac.py             # Scraper de OFAC
+│   ├── scrapper_offshore.py         # Scraper de Offshore Leaks
+│   └── scrapper_world_bank.py       # Scraper de World Bank
+├── run.py                           # Script para ejecutar el servidor
 ├── config.py                        # Configuración
 ├── requirements.txt                 # Dependencias
+├── Dockerfile                       # Docker image
+├── docker-compose.yml               # Docker compose
 ├── README.md                        # Documentación
+├── EXAMPLES.md                      # Ejemplos de uso
 ├── Financial_Risk_API.postman_collection.json  # Colección Postman
 └── output/                          # Directorio de salida de datos
 ```
@@ -373,7 +381,7 @@ eb deploy
 az webapp up --name financial-risk-api --runtime "PYTHON:3.9"
 
 # Configurar startup command
-az webapp config set --startup-file "gunicorn -w 4 -k uvicorn.workers.UvicornWorker main:app"
+az webapp config set --startup-file "gunicorn -w 4 -k uvicorn.workers.UvicornWorker api.main:app"
 ```
 
 ### Docker

@@ -14,7 +14,7 @@ from typing import Dict, List
 import logging
 
 # Import models
-from models import (
+from api.models import (
     EntitySearchRequest,
     SearchResponse,
     MultiSourceSearchResponse,
@@ -23,13 +23,13 @@ from models import (
 )
 
 # Import authentication and rate limiting
-from auth import get_api_key, print_demo_credentials
-from rate_limiter import check_rate_limit, rate_limiter
+from api.auth import get_api_key, print_demo_credentials
+from api.rate_limiter import check_rate_limit, rate_limiter
 
 # Import scrapers
-from scrapper_ofac import search_ofac
-from scrapper_offshore import ICIJOffshoreLeaksScraper
-from scrapper_world_bank import WorldBankScraper
+from scrapers.scrapper_ofac import search_ofac
+from scrapers.scrapper_offshore import ICIJOffshoreLeaksScraper
+from scrapers.scrapper_world_bank import WorldBankScraper
 
 # Configure logging
 logging.basicConfig(
@@ -389,6 +389,7 @@ async def search_all_sources_endpoint(
     - World Bank Debarred Firms
 
     Returns aggregated results from all sources.
+    This counts as only 1 request for rate limiting purposes.
     """
     try:
         # Check rate limit (counts as 1 request, not 3)
@@ -396,25 +397,114 @@ async def search_all_sources_endpoint(
 
         logger.info(f"Multi-source search request for: {search_request.entity_name}")
 
+        # Define async search functions for each source
+        async def search_ofac_internal():
+            try:
+                result = await run_in_executor(search_ofac, search_request.entity_name)
+                return SearchResponse(
+                    source=result["source"],
+                    query=result["query"],
+                    hits=result["hits"],
+                    results=result["results"],
+                    timestamp=datetime.now().isoformat()
+                )
+            except Exception as e:
+                logger.error(f"Error in OFAC search: {str(e)}")
+                return SearchResponse(
+                    source="OFAC",
+                    query=search_request.entity_name,
+                    hits=0,
+                    results=[],
+                    timestamp=datetime.now().isoformat(),
+                    error=str(e)
+                )
+
+        async def search_offshore_internal():
+            try:
+                scraper = ICIJOffshoreLeaksScraper(headless=True)
+                entities, challenge = await run_in_executor(
+                    scraper.scrape_search_results,
+                    search_request.entity_name,
+                    2  # Limit to 2 pages
+                )
+
+                results = []
+                for entity in entities:
+                    results.append({
+                        "entity_name": entity.get("entity_name"),
+                        "entity_url": entity.get("entity_url"),
+                        "jurisdiction": entity.get("jurisdiction"),
+                        "linked_to": entity.get("linked_to"),
+                        "data_from": entity.get("data_from")
+                    })
+
+                return SearchResponse(
+                    source="ICIJ Offshore Leaks",
+                    query=search_request.entity_name,
+                    hits=len(results),
+                    results=results,
+                    timestamp=datetime.now().isoformat(),
+                    error="Human verification challenge detected" if challenge else None
+                )
+            except Exception as e:
+                logger.error(f"Error in Offshore Leaks search: {str(e)}")
+                return SearchResponse(
+                    source="ICIJ Offshore Leaks",
+                    query=search_request.entity_name,
+                    hits=0,
+                    results=[],
+                    timestamp=datetime.now().isoformat(),
+                    error=str(e)
+                )
+
+        async def search_worldbank_internal():
+            try:
+                scraper = WorldBankScraper()
+                all_firms = await run_in_executor(scraper.scrape)
+
+                if all_firms:
+                    filtered_firms = scraper.filter_by_name(search_request.entity_name, all_firms)
+                else:
+                    filtered_firms = []
+
+                results = []
+                for firm in filtered_firms:
+                    results.append({
+                        "firm_name": firm.get("SUPP_NAME"),
+                        "address": firm.get("SUPP_ADDR"),
+                        "country": firm.get("COUNTRY_NAME"),
+                        "from_date": firm.get("DEBAR_FROM_DATE"),
+                        "to_date": firm.get("DEBAR_TO_DATE"),
+                        "grounds": firm.get("DEBAR_REASON")
+                    })
+
+                return SearchResponse(
+                    source="World Bank Debarred Firms",
+                    query=search_request.entity_name,
+                    hits=len(results),
+                    results=results,
+                    timestamp=datetime.now().isoformat()
+                )
+            except Exception as e:
+                logger.error(f"Error in World Bank search: {str(e)}")
+                return SearchResponse(
+                    source="World Bank Debarred Firms",
+                    query=search_request.entity_name,
+                    hits=0,
+                    results=[],
+                    timestamp=datetime.now().isoformat(),
+                    error=str(e)
+                )
+
         # Run all searches in parallel
-        results = await asyncio.gather(
-            search_ofac_endpoint(request, search_request, api_key),
-            search_offshore_leaks_endpoint(request, search_request, api_key),
-            search_world_bank_endpoint(request, search_request, api_key),
-            return_exceptions=True
+        sources = await asyncio.gather(
+            search_ofac_internal(),
+            search_offshore_internal(),
+            search_worldbank_internal()
         )
 
-        # Process results
-        sources = []
-        total_hits = 0
-
-        for result in results:
-            if isinstance(result, Exception):
-                logger.error(f"Error in multi-source search: {str(result)}")
-                continue
-            if isinstance(result, SearchResponse):
-                sources.append(result)
-                total_hits += result.hits
+        # Calculate total hits
+        total_hits = sum(source.hits for source in sources)
 
         return MultiSourceSearchResponse(
             query=search_request.entity_name,
@@ -472,7 +562,7 @@ if __name__ == "__main__":
 
     # Run the server
     uvicorn.run(
-        "main:app",
+        "api.main:app",
         host="0.0.0.0",
         port=8000,
         reload=True,
