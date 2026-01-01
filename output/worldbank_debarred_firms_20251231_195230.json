@@ -1,0 +1,73 @@
+{
+  "timestamp": "2025-12-31T19:52:30.476004",
+  "source": "https://projects.worldbank.org/en/projects-operations/procurement/debarred-firms",
+  "total_firms": 11,
+  "data": [
+    {
+      "0": "Name of Firm & Address",
+      "1": "Date of Imposition of Sanction",
+      "2": "Sanction Imposed",
+      "3": "Grounds"
+    },
+    {
+      "0": "OAO Armada *12",
+      "1": "Ongoing",
+      "2": "Letter of reprimand",
+      "3": "Sanctions Procedures, Section 9.04(a)"
+    },
+    {
+      "0": "PT. Bumirejo *13",
+      "1": "Ongoing",
+      "2": "Letter of reprimand‚",
+      "3": "January 1999 Procurement Guidelines, para. 1.15(a)(ii)"
+    },
+    {
+      "0": "TPF GETINSA EUROESTUDIOS S.L. *59Ramón de Aguinaga, 8Madrid, 28028Spain",
+      "1": "Feberuary 29, 2024 - November 28, 2027",
+      "2": "Conditional Non-debarment",
+      "3": "Corrupt and Collusive Practices"
+    },
+    {
+      "0": "Engr. Amin Moussalli, Managing Director, AIM Consultants Limited. *61Plot 267A, Etim Inyang Crescent, Victoria Island Annex, Lagos, Nigeria.",
+      "1": "December 22, 2024 – June 21, 2026",
+      "2": "Conditional Non-debarment",
+      "3": "Corrupt Practice"
+    },
+    {
+      "0": "Regional Integrated Multi-Hazard Early Warning System for Africa and Asia *65 Second Floor, Outreach Building Asian Institute of Technology Campus 58 Moo 9 Paholyothin Rd., Klong Nueng Klong Luang, Pathumthani 12120 Thailand",
+      "1": "January 15, 2025 – July 14, 2026",
+      "2": "Conditional Non-debarment",
+      "3": "Fraudulent Practices"
+    },
+    {
+      "0": "Stichting Cordaid *66Grote Markstraat 45, 251 1BH's, Gravenhage Netherlands",
+      "1": "February 11, 2025 – August 10, 2026",
+      "2": "Conditional Non-debarment",
+      "3": "Fraudulent Practice"
+    },
+    {
+      "0": "FairClimateFund B.V*66Arthur van Schendelstraat 550, 3511 MH Utrecht Netherlands",
+      "1": "February 11, 2025 – August 10, 2026",
+      "2": "Conditional Non-debarmen",
+      "3": "Controlled Affiliate of a Sanctioned Entity"
+    },
+    {
+      "0": "Stichting Cordaid Expats*66Grote Marktstraat 45, 2511 BH 's, Gravenhage Netherlands",
+      "1": "February 11, 2025 – August 10, 2026",
+      "2": "Conditional Non-debarmen",
+      "3": "Controlled Affiliate of a Sanctioned Entity"
+    },
+    {
+      "0": "Stichting lnterkerkelijke Organisatie voor Ontwikkelingssamenwerking, ICCO*66Grote Marktstraat 45, 2511 BH 's, Gravenhage Netherlands",
+      "1": "February 11, 2025 – August 10, 2026",
+      "2": "Conditional Non-debarmen",
+      "3": "Controlled Affiliate of a Sanctioned Entity"
+    },
+    {
+      "0": "IQVIA Consulting and Information Services India *69Unit No. 2001, 20th Floor, One Lodha Place, Senapti Bapat Marg, Lower Parel, Delisle Road, Mumbai, Maharashtra, 400013 India",
+      "1": "June 17, 2025 – December 16, 2026",
+      "2": "Conditional Non-debarmen",
+      "3": "Fraudulent Practices"
+    }
+  ]
+}

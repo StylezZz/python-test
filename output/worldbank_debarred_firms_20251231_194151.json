@@ -1,0 +1,73 @@
+{
+  "timestamp": "2025-12-31T19:41:51.499242",
+  "source": "https://projects.worldbank.org/en/projects-operations/procurement/debarred-firms",
+  "total_firms": 11,
+  "data": [
+    {
+      "Name of Firm & Address": "Name of Firm & Address",
+      "Date of Imposition of Sanction": "Date of Imposition of Sanction",
+      "Sanction Imposed": "Sanction Imposed",
+      "Grounds": "Grounds"
+    },
+    {
+      "Name of Firm & Address": "OAO Armada *12",
+      "Date of Imposition of Sanction": "Ongoing",
+      "Sanction Imposed": "Letter of reprimand",
+      "Grounds": "Sanctions Procedures, Section 9.04(a)"
+    },
+    {
+      "Name of Firm & Address": "PT. Bumirejo *13",
+      "Date of Imposition of Sanction": "Ongoing",
+      "Sanction Imposed": "Letter of reprimand‚",
+      "Grounds": "January 1999 Procurement Guidelines, para. 1.15(a)(ii)"
+    },
+    {
+      "Name of Firm & Address": "TPF GETINSA EUROESTUDIOS S.L.*59Ramón de Aguinaga, 8Madrid, 28028Spain",
+      "Date of Imposition of Sanction": "Feberuary 29, 2024 - November 28, 2027",
+      "Sanction Imposed": "Conditional Non-debarment",
+      "Grounds": "Corrupt and Collusive Practices"
+    },
+    {
+      "Name of Firm & Address": "Engr. Amin Moussalli, Managing Director, AIM Consultants Limited. *61Plot 267A, Etim Inyang Crescent,Victoria Island Annex, Lagos, Nigeria.",
+      "Date of Imposition of Sanction": "December 22, 2024 – June 21, 2026",
+      "Sanction Imposed": "Conditional Non-debarment",
+      "Grounds": "Corrupt Practice"
+    },
+    {
+      "Name of Firm & Address": "Regional Integrated Multi-Hazard Early Warning System for Africa and Asia*65Second Floor, Outreach Building Asian Institute of Technology Campus 58 Moo 9 Paholyothin Rd., Klong Nueng Klong Luang, Pathumthani 12120Thailand",
+      "Date of Imposition of Sanction": "January 15, 2025 – July 14, 2026",
+      "Sanction Imposed": "Conditional Non-debarment",
+      "Grounds": "Fraudulent Practices"
+    },
+    {
+      "Name of Firm & Address": "Stichting Cordaid*66Grote Markstraat 45, 251 1BH's, GravenhageNetherlands",
+      "Date of Imposition of Sanction": "February 11, 2025 – August 10, 2026",
+      "Sanction Imposed": "Conditional Non-debarment",
+      "Grounds": "Fraudulent Practice"
+    },
+    {
+      "Name of Firm & Address": "FairClimateFund B.V*66Arthur van Schendelstraat 550, 3511 MH UtrechtNetherlands",
+      "Date of Imposition of Sanction": "February 11, 2025 – August 10, 2026",
+      "Sanction Imposed": "Conditional Non-debarmen",
+      "Grounds": "Controlled Affiliate of a Sanctioned Entity"
+    },
+    {
+      "Name of Firm & Address": "Stichting Cordaid Expats*66Grote Marktstraat 45, 2511 BH 's, GravenhageNetherlands",
+      "Date of Imposition of Sanction": "February 11, 2025 – August 10, 2026",
+      "Sanction Imposed": "Conditional Non-debarmen",
+      "Grounds": "Controlled Affiliate of a Sanctioned Entity"
+    },
+    {
+      "Name of Firm & Address": "Stichting lnterkerkelijke Organisatie voor Ontwikkelingssamenwerking, ICCO*66Grote Marktstraat 45, 2511 BH 's, GravenhageNetherlands",
+      "Date of Imposition of Sanction": "February 11, 2025 – August 10, 2026",
+      "Sanction Imposed": "Conditional Non-debarmen",
+      "Grounds": "Controlled Affiliate of a Sanctioned Entity"
+    },
+    {
+      "Name of Firm & Address": "IQVIA Consulting and Information Services India*69Unit No. 2001, 20th Floor, One Lodha Place, Senapti Bapat Marg, Lower Parel, Delisle Road, Mumbai, Maharashtra, 400013India",
+      "Date of Imposition of Sanction": "June 17, 2025 – December 16, 2026",
+      "Sanction Imposed": "Conditional Non-debarmen",
+      "Grounds": "Fraudulent Practices"
+    }
+  ]
+}

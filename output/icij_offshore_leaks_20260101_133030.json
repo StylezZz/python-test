@@ -1,0 +1,3548 @@
+{
+  "timestamp": "2026-01-01T13:30:30.817747",
+  "source": "https://offshoreleaks.icij.org/search",
+  "total_entities": 354,
+  "challenge_detected": false,
+  "data": [
+    {
+      "entity_name": "LONDON FOUNDATION",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10159079",
+      "jurisdiction": "Panama",
+      "linked_to": "Belize",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.957707"
+    },
+    {
+      "entity_name": "LONDON LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20083487",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.957868"
+    },
+    {
+      "entity_name": "London-Africa",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82095279",
+      "jurisdiction": "Mauritius",
+      "linked_to": "Mauritius",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.957933"
+    },
+    {
+      "entity_name": "LONDON STORE",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/85000913",
+      "jurisdiction": "Aruba",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.957992"
+    },
+    {
+      "entity_name": "LONDON BOUTIQUE",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/85007815",
+      "jurisdiction": "Aruba",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.958048"
+    },
+    {
+      "entity_name": "TRUECORP (LONDON) LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10093642",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Panama",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.958099"
+    },
+    {
+      "entity_name": "LONDON BROMPTONS LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10078463",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Jersey",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.958150"
+    },
+    {
+      "entity_name": "LONDON RIVERSIDE LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10086036",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Singapore",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.958202"
+    },
+    {
+      "entity_name": "LONDON ADVISORS INC.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10074275",
+      "jurisdiction": "Panama",
+      "linked_to": "Switzerland",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.958255"
+    },
+    {
+      "entity_name": "LONDON WALL LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10057189",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Hong Kong",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.958306"
+    },
+    {
+      "entity_name": "LONDON & EMIRATES LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10115437",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Mauritius",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.958356"
+    },
+    {
+      "entity_name": "LONDON 786 Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10156297",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "United Kingdom",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.958406"
+    },
+    {
+      "entity_name": "London.com Inc.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10157676",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Hong Kong",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.958456"
+    },
+    {
+      "entity_name": "LONDON PROPERTIES LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10171789",
+      "jurisdiction": "Bahamas",
+      "linked_to": "Guernsey",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.958506"
+    },
+    {
+      "entity_name": "LONDON TAILORS LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10180863",
+      "jurisdiction": "Bahamas",
+      "linked_to": "Cyprus",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.958558"
+    },
+    {
+      "entity_name": "LONDON PARTNERS LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10188898",
+      "jurisdiction": "Bahamas",
+      "linked_to": "Belize",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.958612"
+    },
+    {
+      "entity_name": "MOZART LONDON LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10197595",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "United Kingdom",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.958663"
+    },
+    {
+      "entity_name": "LONDON ELECTRIC LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10200002",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Switzerland",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.958714"
+    },
+    {
+      "entity_name": "LONDON LUMBER LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10012692",
+      "jurisdiction": "British Anguilla",
+      "linked_to": "China",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.958764"
+    },
+    {
+      "entity_name": "LONDON STAR LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10041760",
+      "jurisdiction": "Niue",
+      "linked_to": "Niue",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.958814"
+    },
+    {
+      "entity_name": "LONDON WALL LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10019998",
+      "jurisdiction": "Seychelles",
+      "linked_to": "Monaco",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.958864"
+    },
+    {
+      "entity_name": "LONDON HUOMIWEIER LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10007821",
+      "jurisdiction": "Samoa",
+      "linked_to": "Hong Kong",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.958914"
+    },
+    {
+      "entity_name": "The London Trust",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/172436",
+      "jurisdiction": "Cook Islands",
+      "linked_to": "Cook Islands",
+      "data_from": "Offshore Leaks",
+      "data_from_url": "https://www.icij.org/investigations/offshore",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.958963"
+    },
+    {
+      "entity_name": "London Group Ltd.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/190098",
+      "jurisdiction": "Not identified",
+      "linked_to": "British Virgin Islands, Latvia",
+      "data_from": "Offshore Leaks",
+      "data_from_url": "https://www.icij.org/investigations/offshore",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.959013"
+    },
+    {
+      "entity_name": "London Alliance Ltd.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/194935",
+      "jurisdiction": "Not identified",
+      "linked_to": "British Virgin Islands, Latvia",
+      "data_from": "Offshore Leaks",
+      "data_from_url": "https://www.icij.org/investigations/offshore",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.959066"
+    },
+    {
+      "entity_name": "London Commerce Ltd.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/224041",
+      "jurisdiction": "Not identified",
+      "linked_to": "British Virgin Islands, United Kingdom",
+      "data_from": "Offshore Leaks",
+      "data_from_url": "https://www.icij.org/investigations/offshore",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.959116"
+    },
+    {
+      "entity_name": "London Financial Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/217237",
+      "jurisdiction": "Not identified",
+      "linked_to": "United Kingdom, British Virgin Islands",
+      "data_from": "Offshore Leaks",
+      "data_from_url": "https://www.icij.org/investigations/offshore",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.959167"
+    },
+    {
+      "entity_name": "UBS AG, London",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/188214",
+      "jurisdiction": "Not identified",
+      "linked_to": "Not identified",
+      "data_from": "Offshore Leaks",
+      "data_from_url": "https://www.icij.org/investigations/offshore",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.959218"
+    },
+    {
+      "entity_name": "LONDON INTERMEDIATE INC.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20009072",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.959268"
+    },
+    {
+      "entity_name": "FIRST LONDON CORPORATION",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20004701",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.959318"
+    },
+    {
+      "entity_name": "LONDON INVESTMENTS LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20006907",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.959367"
+    },
+    {
+      "entity_name": "LONDON ENTERPRISES INC.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20021304",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.959417"
+    },
+    {
+      "entity_name": "LONDON PROPERTIES LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20031524",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.959467"
+    },
+    {
+      "entity_name": "LONDON & PROVINCIAL LTD",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20029890",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.959517"
+    },
+    {
+      "entity_name": "LONDON ANTIQUES LTD",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20026310",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.959580"
+    },
+    {
+      "entity_name": "LONDON INTERNATIONAL INC.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20051557",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.959631"
+    },
+    {
+      "entity_name": "LONDON HOLDINGS LTD",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20061305",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.959681"
+    },
+    {
+      "entity_name": "LONDON CAGED CORP.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20069379",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.959731"
+    },
+    {
+      "entity_name": "SAS LONDON GROUP",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20073898",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.959780"
+    },
+    {
+      "entity_name": "VERITAS (LONDON) LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20083223",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.959829"
+    },
+    {
+      "entity_name": "LONDON ENTERPRISES LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20083511",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.959879"
+    },
+    {
+      "entity_name": "LONDON GENEVA INC.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20076345",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.959928"
+    },
+    {
+      "entity_name": "LONDON RESOURCES INC",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20087506",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.959978"
+    },
+    {
+      "entity_name": "LONDON FUND LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20087596",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.960027"
+    },
+    {
+      "entity_name": "LONDON TAILORS LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20115965",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.960076"
+    },
+    {
+      "entity_name": "NEW LONDON INC.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20098239",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.960126"
+    },
+    {
+      "entity_name": "LONDON PARTNERS LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20159923",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.960175"
+    },
+    {
+      "entity_name": "LONDON BRIDGE LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20142681",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.960227"
+    },
+    {
+      "entity_name": "Duiske London Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20164346",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.960277"
+    },
+    {
+      "entity_name": "Appleby (London) LLC",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82020489",
+      "jurisdiction": "Isle of Man",
+      "linked_to": "Isle of Man",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.960326"
+    },
+    {
+      "entity_name": "Appleby London PCC",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82015565",
+      "jurisdiction": "Jersey",
+      "linked_to": "Jersey",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.960375"
+    },
+    {
+      "entity_name": "London Investments Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82015295",
+      "jurisdiction": "Cayman Islands",
+      "linked_to": "Cayman Islands",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.960424"
+    },
+    {
+      "entity_name": "London River Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82010983",
+      "jurisdiction": "Cayman Islands",
+      "linked_to": "Cayman Islands",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.960475"
+    },
+    {
+      "entity_name": "London 28 Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82012259",
+      "jurisdiction": "Cayman Islands",
+      "linked_to": "Cayman Islands",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.960524"
+    },
+    {
+      "entity_name": "London 27 Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82012262",
+      "jurisdiction": "Cayman Islands",
+      "linked_to": "Cayman Islands",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.960576"
+    },
+    {
+      "entity_name": "London Investment Corporation",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82016177",
+      "jurisdiction": "Seychelles",
+      "linked_to": "Seychelles",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.960627"
+    },
+    {
+      "entity_name": "LONDON & EASTERN LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/30001424",
+      "jurisdiction": "Bahamas",
+      "linked_to": "Bahamas",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.960677"
+    },
+    {
+      "entity_name": "LONDON WALL LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/30009124",
+      "jurisdiction": "Bahamas",
+      "linked_to": "Bahamas",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.960729"
+    },
+    {
+      "entity_name": "FIRST LONDON CORPORATION",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200112631",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.960777"
+    },
+    {
+      "entity_name": "LONDON CAPITAL LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200117682",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.960826"
+    },
+    {
+      "entity_name": "LONDON S.A.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200118219",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.960874"
+    },
+    {
+      "entity_name": "LONDON REINSURANCE, LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200121556",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.960922"
+    },
+    {
+      "entity_name": "LONDON ENTERPRISES LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200121600",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.960971"
+    },
+    {
+      "entity_name": "LOCATION LONDON LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200122808",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.961020"
+    },
+    {
+      "entity_name": "LONDON ALLIED LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200123395",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.961069"
+    },
+    {
+      "entity_name": "London Glory Ltd.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200131689",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.961119"
+    },
+    {
+      "entity_name": "London Grey Inc.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200140497",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.961168"
+    },
+    {
+      "entity_name": "LONDON DERRY LLC",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200500208",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.961216"
+    },
+    {
+      "entity_name": "LONDON MANAGEMENT, LLC",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200504819",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.961266"
+    },
+    {
+      "entity_name": "LONDON PARTNERS LLC",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200510795",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.961316"
+    },
+    {
+      "entity_name": "LONDON PROPERTIES LLC",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200513694",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.961364"
+    },
+    {
+      "entity_name": "LONDON SYSTEMS LLC",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200515608",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.961413"
+    },
+    {
+      "entity_name": "London Segovia LLC",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200516656",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.961463"
+    },
+    {
+      "entity_name": "LONDON RESIDENCE TRUST",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200700083",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.961512"
+    },
+    {
+      "entity_name": "LONDON FIRST INC.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/240026063",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "British Virgin Islands",
+      "data_from": "Pandora Papers",
+      "data_from_url": "https://www.icij.org/investigations/pandora-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.961569"
+    },
+    {
+      "entity_name": "LONDON IRISH LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/55025674",
+      "jurisdiction": "Malta",
+      "linked_to": "Malta",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.961619"
+    },
+    {
+      "entity_name": "LONDON LEASING LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/55030413",
+      "jurisdiction": "Malta",
+      "linked_to": "Malta",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.961667"
+    },
+    {
+      "entity_name": "LONDON SERVICES LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/55032791",
+      "jurisdiction": "Malta",
+      "linked_to": "Malta",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.961719"
+    },
+    {
+      "entity_name": "London Five Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/55038207",
+      "jurisdiction": "Malta",
+      "linked_to": "Malta",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.961767"
+    },
+    {
+      "entity_name": "LONDON JEWEL LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/55039073",
+      "jurisdiction": "Malta",
+      "linked_to": "Malta",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.961816"
+    },
+    {
+      "entity_name": "LONDON STORES LTD",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/55068558",
+      "jurisdiction": "Malta",
+      "linked_to": "Malta",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.961865"
+    },
+    {
+      "entity_name": "LONDON COMPLIANCE LTD",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/55071262",
+      "jurisdiction": "Malta",
+      "linked_to": "Malta",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.961920"
+    },
+    {
+      "entity_name": "ZIGZAG LONDON LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/240501434",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "N/A",
+      "data_from": "Pandora Papers",
+      "data_from_url": "https://www.icij.org/investigations/pandora-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.961972"
+    },
+    {
+      "entity_name": "NEW LONDON INVESTMENTS LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10097515",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Guernsey",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.962022"
+    },
+    {
+      "entity_name": "Virgo Properties London Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10134968",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Guernsey",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.962071"
+    },
+    {
+      "entity_name": "LONDON BRIDGE MANAGEMENT LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10036733",
+      "jurisdiction": "Niue",
+      "linked_to": "United Kingdom",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.962121"
+    },
+    {
+      "entity_name": "LONDON FINANCIAL HOLDINGS INC.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10036969",
+      "jurisdiction": "Niue",
+      "linked_to": "Belize",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.962169"
+    },
+    {
+      "entity_name": "LONDON COMMERCIAL DEVELOPMENTS LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10088666",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "United Kingdom",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.962219"
+    },
+    {
+      "entity_name": "LONDON PROPERTIES MANAGEMENT LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10089368",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Jersey",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.962268"
+    },
+    {
+      "entity_name": "LONDON INTERNATIONAL SERVICES LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10090744",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "United Kingdom",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.962318"
+    },
+    {
+      "entity_name": "First London Finance Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10080182",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Switzerland",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.962366"
+    },
+    {
+      "entity_name": "A & F LONDON LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10062214",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Jordan",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.962416"
+    },
+    {
+      "entity_name": "LONDON & MANCHESTER TRADING LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10062702",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Jordan",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.962466"
+    },
+    {
+      "entity_name": "LONDON ORIENTATION (OFFSHORE) LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10064083",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Jersey",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.962515"
+    },
+    {
+      "entity_name": "LONDON PROPERTIES HOLDINGS LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10109708",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Isle of Man",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.962567"
+    },
+    {
+      "entity_name": "MAGNOLIA OF LONDON CORPORATION",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10111950",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "United Arab Emirates",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.962621"
+    },
+    {
+      "entity_name": "LONDON PARK PROPERTIES LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10113067",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Jersey",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.962669"
+    },
+    {
+      "entity_name": "London Asset Holdings Ltd",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10140604",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Jersey",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.962719"
+    },
+    {
+      "entity_name": "London Property Global Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10147091",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "United Kingdom",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.962768"
+    },
+    {
+      "entity_name": "LONDON DISTILLERS (EU) LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10147252",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Guernsey",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:42.962818"
+    },
+    {
+      "entity_name": "London WC2 Investments Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10150403",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Isle of Man",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.813703"
+    },
+    {
+      "entity_name": "PRIME LONDON GROUP LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10154800",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Guernsey",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.813781"
+    },
+    {
+      "entity_name": "London Boutique Homes Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10155810",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Mauritius",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.813836"
+    },
+    {
+      "entity_name": "MAYFAIR PROJECTS (LONDON) LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10157637",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "United Kingdom",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.813886"
+    },
+    {
+      "entity_name": "Salamoun & Sons London Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10160187",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Jordan",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.813936"
+    },
+    {
+      "entity_name": "LONDON TRADING CO. INC.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10164179",
+      "jurisdiction": "Panama",
+      "linked_to": "Monaco",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.813987"
+    },
+    {
+      "entity_name": "LANDMARK INTERNATIONAL (LONDON)INC.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10172727",
+      "jurisdiction": "Bahamas",
+      "linked_to": "United Kingdom",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.814036"
+    },
+    {
+      "entity_name": "LONDON & MERCANTILE ENTERPRISES LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10180501",
+      "jurisdiction": "Bahamas",
+      "linked_to": "United Kingdom",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.814088"
+    },
+    {
+      "entity_name": "London Road Investments Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10183137",
+      "jurisdiction": "Bahamas",
+      "linked_to": "United Arab Emirates",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.814140"
+    },
+    {
+      "entity_name": "ESSENTIAL LONDON S.A.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10192854",
+      "jurisdiction": "Panama",
+      "linked_to": "Dominican Republic",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.814189"
+    },
+    {
+      "entity_name": "London Environmental Services Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10214266",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "United Kingdom",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.814237"
+    },
+    {
+      "entity_name": "LONDON PROPERTY HOLDINGS INC.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10051716",
+      "jurisdiction": "Panama",
+      "linked_to": "United Kingdom",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.814285"
+    },
+    {
+      "entity_name": "HENLEY ESTATES LONDON LTD",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10016246",
+      "jurisdiction": "United Kingdom",
+      "linked_to": "Jersey",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.814333"
+    },
+    {
+      "entity_name": "ALLIED LONDON INVESTMENT LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10016943",
+      "jurisdiction": "British Anguilla",
+      "linked_to": "Isle of Man",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.814381"
+    },
+    {
+      "entity_name": "Links Of London Ltd",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10026884",
+      "jurisdiction": "Seychelles",
+      "linked_to": "Hong Kong",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.814429"
+    },
+    {
+      "entity_name": "LONDON INTERNATIONAL CREDIT CORPORATION",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10004950",
+      "jurisdiction": "Panama",
+      "linked_to": "United Kingdom",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.814496"
+    },
+    {
+      "entity_name": "London National Holdings Inc.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/137662",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "British Virgin Islands",
+      "data_from": "Offshore Leaks",
+      "data_from_url": "https://www.icij.org/investigations/offshore",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.814546"
+    },
+    {
+      "entity_name": "Riverview (London) Partners Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200310",
+      "jurisdiction": "Not identified",
+      "linked_to": "Hong Kong, Not identified",
+      "data_from": "Offshore Leaks",
+      "data_from_url": "https://www.icij.org/investigations/offshore",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.814594"
+    },
+    {
+      "entity_name": "Shirvan Oil (London) Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/211356",
+      "jurisdiction": "Not identified",
+      "linked_to": "United Kingdom, British Virgin Islands",
+      "data_from": "Offshore Leaks",
+      "data_from_url": "https://www.icij.org/investigations/offshore",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.814644"
+    },
+    {
+      "entity_name": "New London International Inc.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/209273",
+      "jurisdiction": "Not identified",
+      "linked_to": "British Virgin Islands, United States",
+      "data_from": "Offshore Leaks",
+      "data_from_url": "https://www.icij.org/investigations/offshore",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.814692"
+    },
+    {
+      "entity_name": "London & Paris Investments Inc.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/223932",
+      "jurisdiction": "Not identified",
+      "linked_to": "British Virgin Islands, Latvia",
+      "data_from": "Offshore Leaks",
+      "data_from_url": "https://www.icij.org/investigations/offshore",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.814740"
+    },
+    {
+      "entity_name": "London Bridge Holdings Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/213333",
+      "jurisdiction": "Not identified",
+      "linked_to": "Not identified, Hong Kong",
+      "data_from": "Offshore Leaks",
+      "data_from_url": "https://www.icij.org/investigations/offshore",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.814787"
+    },
+    {
+      "entity_name": "London City Ventures Inc.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/142224",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "British Virgin Islands",
+      "data_from": "Offshore Leaks",
+      "data_from_url": "https://www.icij.org/investigations/offshore",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.814836"
+    },
+    {
+      "entity_name": "LANDMARK INTERANTIONAL (LONDON) INC.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20000947",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.814885"
+    },
+    {
+      "entity_name": "ALLIED LONDON HOLDINGS LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20018060",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.814933"
+    },
+    {
+      "entity_name": "LONDON ECONOMICS GROUP LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20018085",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.814981"
+    },
+    {
+      "entity_name": "LONDON & SUBURBAN PROPERTIES LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20015300",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.815028"
+    },
+    {
+      "entity_name": "LONDON SHIPPING ASSOCIATES LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20016919",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.815076"
+    },
+    {
+      "entity_name": "FIRST LONDON CAPITAL LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20023296",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.815125"
+    },
+    {
+      "entity_name": "PHILIPS OF LONDON LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20020304",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.815172"
+    },
+    {
+      "entity_name": "LONDON ART PROMOTION LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20017568",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.815221"
+    },
+    {
+      "entity_name": "LONDON BROKERS NASSAU LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20014699",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.815268"
+    },
+    {
+      "entity_name": "LONDON SELECT ENTERPRISES LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20028434",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.815317"
+    },
+    {
+      "entity_name": "NEW LONDON HOLDINGS LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20024302",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.815367"
+    },
+    {
+      "entity_name": "LONDON DEVELOPMENT GROUP LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20040714",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.815414"
+    },
+    {
+      "entity_name": "LONDON MANHATTAN INTERNATIONAL LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20037615",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.815461"
+    },
+    {
+      "entity_name": "LONDON DUTY FREEPORT INC",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20058932",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.815517"
+    },
+    {
+      "entity_name": "TOWER OF LONDON LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20070589",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.815564"
+    },
+    {
+      "entity_name": "ALLIED LONDON INVESTMENT LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20060070",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.815612"
+    },
+    {
+      "entity_name": "EAST LONDON HOLDINGS LTD",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20062048",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.815658"
+    },
+    {
+      "entity_name": "ALLIED LONDON PROPERTY LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20065246",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.815705"
+    },
+    {
+      "entity_name": "LANGLEY OF LONDON LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20076570",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.815754"
+    },
+    {
+      "entity_name": "LONDON OVERSEAS INVESTMENTS LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20082630",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.815802"
+    },
+    {
+      "entity_name": "LONDON EQUITIES GROUP LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20075230",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.815848"
+    },
+    {
+      "entity_name": "LONDON COMMERCIAL GROUP, LTD",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20083480",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.815895"
+    },
+    {
+      "entity_name": "NORTHERN LONDON HOLDINGS CORP",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20089977",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.815942"
+    },
+    {
+      "entity_name": "LONDON HOUSE INTERNATIONAL INC",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20086446",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.815991"
+    },
+    {
+      "entity_name": "LONDON BRIDGE HOLDINGS LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20088221",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.816038"
+    },
+    {
+      "entity_name": "LONDON PROPERTY FACLITIES LTD",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20104741",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.816085"
+    },
+    {
+      "entity_name": "LONDON DEVELOPMENT HOLDINGS LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20121996",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.816132"
+    },
+    {
+      "entity_name": "London Premier Investment Ltd.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20163291",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.816179"
+    },
+    {
+      "entity_name": "GLOBAL LONDON UNDERWRITERS LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20099324",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.816225"
+    },
+    {
+      "entity_name": "LONDON & MERCANTILE ENTERPRISES LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20112572",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.816273"
+    },
+    {
+      "entity_name": "MORE LONDON HOTEL LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128467",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.816320"
+    },
+    {
+      "entity_name": "London Road Investments Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20172422",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.816367"
+    },
+    {
+      "entity_name": "LONDON BRIDGE PROPERTIES LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20141631",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.816415"
+    },
+    {
+      "entity_name": "MORE LONDON MANAGEMENT LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20142415",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.816461"
+    },
+    {
+      "entity_name": "The London Clock Foundation",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/21000259",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.816554"
+    },
+    {
+      "entity_name": "London & Country Mortgages Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82095276",
+      "jurisdiction": "N/A",
+      "linked_to": "United Kingdom",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.816631"
+    },
+    {
+      "entity_name": "London Nominees Fund Ltd.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82008218",
+      "jurisdiction": "Bermuda",
+      "linked_to": "Bermuda",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.816682"
+    },
+    {
+      "entity_name": "London & Edinburgh (Bermuda) Ltd.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82003073",
+      "jurisdiction": "Bermuda",
+      "linked_to": "Bermuda",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.816733"
+    },
+    {
+      "entity_name": "ZZZ-LONDON 31 LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82018484",
+      "jurisdiction": "Cayman Islands",
+      "linked_to": "Cayman Islands",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.816782"
+    },
+    {
+      "entity_name": "ZZZ-LONDON 36 LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82018485",
+      "jurisdiction": "Cayman Islands",
+      "linked_to": "Cayman Islands",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.816831"
+    },
+    {
+      "entity_name": "London Bridge Shipping Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82012158",
+      "jurisdiction": "Cayman Islands",
+      "linked_to": "Cayman Islands, Monaco",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.816879"
+    },
+    {
+      "entity_name": "Universal Exports (London) Ltd.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82007870",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "British Virgin Islands",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.816928"
+    },
+    {
+      "entity_name": "London Mining Construction Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82014062",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "British Virgin Islands",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.816976"
+    },
+    {
+      "entity_name": "London Mining Services Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82014063",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "British Virgin Islands",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.817024"
+    },
+    {
+      "entity_name": "Prime London Holdings Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82014025",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "British Virgin Islands",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.817071"
+    },
+    {
+      "entity_name": "LONDON INVESTMENT COMPANY LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/30000318",
+      "jurisdiction": "Bahamas",
+      "linked_to": "Bahamas",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.817117"
+    },
+    {
+      "entity_name": "LONDON INVESTMENT TRUST, LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/30000817",
+      "jurisdiction": "Bahamas",
+      "linked_to": "Bahamas",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.817164"
+    },
+    {
+      "entity_name": "MAYFAIR LONDON BANK LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/30007492",
+      "jurisdiction": "Bahamas",
+      "linked_to": "Bahamas",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.817214"
+    },
+    {
+      "entity_name": "LONDON & EUROPEAN HOLDINGS LTD",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/30020017",
+      "jurisdiction": "Bahamas",
+      "linked_to": "Bahamas",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.817261"
+    },
+    {
+      "entity_name": "LONDON CAPITAL COMPANY LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/30022450",
+      "jurisdiction": "Bahamas",
+      "linked_to": "Bahamas",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.817308"
+    },
+    {
+      "entity_name": "LONDON LIFE INSURANCE COMPANY",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/100631837",
+      "jurisdiction": "Barbados",
+      "linked_to": "Canada, Barbados",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.817355"
+    },
+    {
+      "entity_name": "LONDON LIFE FINANCIAL CORPORATION",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/100905776",
+      "jurisdiction": "Barbados",
+      "linked_to": "Barbados",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.817403"
+    },
+    {
+      "entity_name": "NEW LONDON RESIDENTIAL LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/101735702",
+      "jurisdiction": "Barbados",
+      "linked_to": "Barbados",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.817450"
+    },
+    {
+      "entity_name": "LONDON TRUST CO. LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200101849",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.817510"
+    },
+    {
+      "entity_name": "WEST LONDON PROPERTIES LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200102021",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.817561"
+    },
+    {
+      "entity_name": "LONDON GENERAL INSURANCE COMPANY",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200104131",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.817609"
+    },
+    {
+      "entity_name": "NEW LONDON REINSURANCE, LTD",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200104296",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.817658"
+    },
+    {
+      "entity_name": "LONDON CHARTERED HOLDINGS LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200106476",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.817707"
+    },
+    {
+      "entity_name": "LONDON CASINO (INTERNATIONAL) LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200108309",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.817754"
+    },
+    {
+      "entity_name": "LONDON ASEAN COMPANY, LTD",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200109049",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.817801"
+    },
+    {
+      "entity_name": "FIRST LONDON TRADE LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200110353",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.817848"
+    },
+    {
+      "entity_name": "FIRST LONDON SALES LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200110355",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.817895"
+    },
+    {
+      "entity_name": "LONDON DUBLIN FINANCIAL CORP.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200112318",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.817942"
+    },
+    {
+      "entity_name": "STANDARD RANK LONDON LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200113654",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.817989"
+    },
+    {
+      "entity_name": "BELGRAVE LONDON S.A.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200116614",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.818035"
+    },
+    {
+      "entity_name": "CENTRAL LONDON PROPERTIES LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200117167",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.818081"
+    },
+    {
+      "entity_name": "LONDON CAPITAL HOLDING LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200121909",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.818127"
+    },
+    {
+      "entity_name": "FIRST LONDON CAPITAL LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200123087",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.818177"
+    },
+    {
+      "entity_name": "LONDON BET HOLDINGS LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200123920",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.818235"
+    },
+    {
+      "entity_name": "London Securities Company, Limited.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200125459",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.818283"
+    },
+    {
+      "entity_name": "LONDON & STERLING CAPITAL LTD",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200127864",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.818331"
+    },
+    {
+      "entity_name": "FIRST LONDON TRUST CO.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200129028",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.818377"
+    },
+    {
+      "entity_name": "London Property Holdings PLC",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200129296",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.818423"
+    },
+    {
+      "entity_name": "LONDON INVESTMENT PROPERTIES PLC",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200130005",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.818468"
+    },
+    {
+      "entity_name": "Capital Invest London Ltd",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200138383",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.818514"
+    },
+    {
+      "entity_name": "London Specific Economics Ltd",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200138901",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.818562"
+    },
+    {
+      "entity_name": "London America Insurance Company",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200139624",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:29:52.818611"
+    },
+    {
+      "entity_name": "LONDON & MERCANTILE INVESTMENTS LLC",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200500432",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.153846"
+    },
+    {
+      "entity_name": "LONDON & CALEDONIAN CAPITAL LLC",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200501120",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.153959"
+    },
+    {
+      "entity_name": "LONDON & MEDITERRANEAN INVESTMENTS LLC",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200501574",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.154047"
+    },
+    {
+      "entity_name": "LONDON INDEX PARTNERS LLC",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200501622",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.154104"
+    },
+    {
+      "entity_name": "LONDON FOX ASSOCIATES LLC",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200503100",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.154233"
+    },
+    {
+      "entity_name": "LONDON IRISH INVESTMENTS LLC",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200503379",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.154292"
+    },
+    {
+      "entity_name": "International Ventures (London) LC",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200507258",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.154342"
+    },
+    {
+      "entity_name": "Miklin of London, LLC",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200515868",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.154398"
+    },
+    {
+      "entity_name": "London Caricom Services LLC",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200518050",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.154445"
+    },
+    {
+      "entity_name": "LONDON INTERNATIONAL FIDUCIARY TRUST",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200801847",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.154494"
+    },
+    {
+      "entity_name": "MSP LONDON PROPERTIES LTD",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/240370031",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "British Virgin Islands",
+      "data_from": "Pandora Papers",
+      "data_from_url": "https://www.icij.org/investigations/pandora-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.154542"
+    },
+    {
+      "entity_name": "LONDON CAPITAL MANAGERS LTD",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/240371025",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "British Virgin Islands",
+      "data_from": "Pandora Papers",
+      "data_from_url": "https://www.icij.org/investigations/pandora-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.154590"
+    },
+    {
+      "entity_name": "LONDON MARINE INVESTORS LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/240080470",
+      "jurisdiction": "N/A",
+      "linked_to": "N/A",
+      "data_from": "Pandora Papers",
+      "data_from_url": "https://www.icij.org/investigations/pandora-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.154638"
+    },
+    {
+      "entity_name": "The London & Tokyo Corporation",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/240023188",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "British Virgin Islands",
+      "data_from": "Pandora Papers",
+      "data_from_url": "https://www.icij.org/investigations/pandora-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.154685"
+    },
+    {
+      "entity_name": "BIN LONDON HOLDINGS LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/240021286",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "British Virgin Islands",
+      "data_from": "Pandora Papers",
+      "data_from_url": "https://www.icij.org/investigations/pandora-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.154733"
+    },
+    {
+      "entity_name": "ALLIED LONDON PROPERTY LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/240021335",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "British Virgin Islands",
+      "data_from": "Pandora Papers",
+      "data_from_url": "https://www.icij.org/investigations/pandora-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.154781"
+    },
+    {
+      "entity_name": "LONDON HOUSE PROPERTIES LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/55034709",
+      "jurisdiction": "Malta",
+      "linked_to": "Malta",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.154830"
+    },
+    {
+      "entity_name": "LONDON FIVE HOLDING LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/55038206",
+      "jurisdiction": "Malta",
+      "linked_to": "Malta",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.154878"
+    },
+    {
+      "entity_name": "H RECORDS LONDON LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/55056881",
+      "jurisdiction": "Malta",
+      "linked_to": "Malta",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.154926"
+    },
+    {
+      "entity_name": "LONDON TRADER MARITIME LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/55058836",
+      "jurisdiction": "Malta",
+      "linked_to": "Malta",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.154986"
+    },
+    {
+      "entity_name": "QM OF LONDON LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/55061037",
+      "jurisdiction": "Malta",
+      "linked_to": "Malta",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.155035"
+    },
+    {
+      "entity_name": "LONDON COMPLIANCE HOLDINGS LTD",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/55071261",
+      "jurisdiction": "Malta",
+      "linked_to": "Malta",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.155083"
+    },
+    {
+      "entity_name": "HYGIENE FRESH LONDON LTD",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/240461308",
+      "jurisdiction": "United Kingdom",
+      "linked_to": "N/A",
+      "data_from": "Pandora Papers",
+      "data_from_url": "https://www.icij.org/investigations/pandora-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.155131"
+    },
+    {
+      "entity_name": "VIRGO PROPERTIES LONDON LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/240501354",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "N/A",
+      "data_from": "Pandora Papers",
+      "data_from_url": "https://www.icij.org/investigations/pandora-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.155177"
+    },
+    {
+      "entity_name": "GERTLER PROPERTIES (LONDON-FRANKFURT) LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10057102",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Guernsey",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.155224"
+    },
+    {
+      "entity_name": "ENGLAND LONDON MEDICAL COLLEGE LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10108053",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Hong Kong",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.155271"
+    },
+    {
+      "entity_name": "LONDON LEISURE INVESTMENT GROUP LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10124968",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Jordan",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.155317"
+    },
+    {
+      "entity_name": "WEST END LONDON PROPERTY LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10141792",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Jersey",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.155363"
+    },
+    {
+      "entity_name": "LONDON PREMIER PROPERTIES 1) LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10150307",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Gibraltar",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.155410"
+    },
+    {
+      "entity_name": "London International Mining S.A.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10152011",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Singapore",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.155457"
+    },
+    {
+      "entity_name": "London S.J.Hongbo Jewellery. Ltd",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10159502",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Hong Kong",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.155504"
+    },
+    {
+      "entity_name": "LONDON AND PROVINCIAL HOLDINGS INC.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10167362",
+      "jurisdiction": "Panama",
+      "linked_to": "United Kingdom",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.155552"
+    },
+    {
+      "entity_name": "LONDON AND PROVINCIAL INVESTMENTS INC.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10167533",
+      "jurisdiction": "Panama",
+      "linked_to": "Jersey",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.156319"
+    },
+    {
+      "entity_name": "London Holdings (Latin America) Inc.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10208446",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Bahamas",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.156396"
+    },
+    {
+      "entity_name": "FINANCIAL LONDON GROUP S.A.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10049760",
+      "jurisdiction": "Panama",
+      "linked_to": "Luxembourg",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.156456"
+    },
+    {
+      "entity_name": "Navigator London Financial Group Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/204277",
+      "jurisdiction": "Not identified",
+      "linked_to": "British Virgin Islands, Russia",
+      "data_from": "Offshore Leaks",
+      "data_from_url": "https://www.icij.org/investigations/offshore",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.156567"
+    },
+    {
+      "entity_name": "London and Zurich Investment Corporation",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/229463",
+      "jurisdiction": "Not identified",
+      "linked_to": "Panama, Not identified",
+      "data_from": "Offshore Leaks",
+      "data_from_url": "https://www.icij.org/investigations/offshore",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.156633"
+    },
+    {
+      "entity_name": "LONDON HOLDINGS (LATIN AMERICA) INC.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20050741",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.156769"
+    },
+    {
+      "entity_name": "GOLD LONDON INVESTMENTS S.A",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20054592",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.157023"
+    },
+    {
+      "entity_name": "CITY OF LONDON FIDUCIARIES LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20048435",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.157101"
+    },
+    {
+      "entity_name": "LONDON INTERNET EXCHANGE INTERNATIONAL LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20095287",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.157160"
+    },
+    {
+      "entity_name": "LONDON HOSPITALITY GROUP HOLDINGS LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20093514",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.157218"
+    },
+    {
+      "entity_name": "THE LONDON COUNTRY CLUB LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20116638",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.157444"
+    },
+    {
+      "entity_name": "LONDON & AMSTERDAM (HH) HOLDINGS LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128185",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.157561"
+    },
+    {
+      "entity_name": "TWO MORE LONDON TWO LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128352",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.157740"
+    },
+    {
+      "entity_name": "SIX MORE LONDON THREE LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128353",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.157808"
+    },
+    {
+      "entity_name": "TWO MORE LONDON ONE LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128388",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.157992"
+    },
+    {
+      "entity_name": "TWO MORE LONDON THREE LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128389",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.158122"
+    },
+    {
+      "entity_name": "TWO MORE LONDON FOUR LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128390",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.158370"
+    },
+    {
+      "entity_name": "TWO MORE LONDON FIVE LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128391",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.158444"
+    },
+    {
+      "entity_name": "TWO MORE LONDON SIX LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128392",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.158573"
+    },
+    {
+      "entity_name": "SIX MORE LONDON FOUR LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128394",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.158820"
+    },
+    {
+      "entity_name": "SIX MORE LONDON TWO LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128396",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.158972"
+    },
+    {
+      "entity_name": "SIX MORE LONDON ONE LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128397",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.159035"
+    },
+    {
+      "entity_name": "THREE MORE LONDON TWO LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128412",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.159087"
+    },
+    {
+      "entity_name": "THREE MORE LONDON THREE LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128413",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.159136"
+    },
+    {
+      "entity_name": "THREE MORE LONDON FOUR LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128414",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.159185"
+    },
+    {
+      "entity_name": "THREE MORE LONDON FIVE LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128416",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.159234"
+    },
+    {
+      "entity_name": "THREE MORE LONDON ONE LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128418",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.159282"
+    },
+    {
+      "entity_name": "THREE MORE LONDON SEVEN LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128419",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.159331"
+    },
+    {
+      "entity_name": "THREE MORE LONDON EIGHT LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128420",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.159391"
+    },
+    {
+      "entity_name": "THREE MORE LONDON NINE LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128421",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.159441"
+    },
+    {
+      "entity_name": "THREE MORE LONDON SIX LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128423",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.159489"
+    },
+    {
+      "entity_name": "B.H. LONDON MERCANTILE CORPORATION",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20112778",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.159536"
+    },
+    {
+      "entity_name": "NEW LONDON IDEM INVESTMENTS LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20160223",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.159585"
+    },
+    {
+      "entity_name": "MORE LONDON HOLDINGS ONE LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20142218",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.159636"
+    },
+    {
+      "entity_name": "MORE LONDON HOLDINGS TWO LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20142219",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.159683"
+    },
+    {
+      "entity_name": "Royal London Management Services Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82119271",
+      "jurisdiction": "N/A",
+      "linked_to": "United Kingdom",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.159731"
+    },
+    {
+      "entity_name": "NORTH AMERICAN LONDON UNDERWRITERS, LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82001778",
+      "jurisdiction": "Bermuda",
+      "linked_to": "Bermuda",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.159779"
+    },
+    {
+      "entity_name": "The Biz (London) International Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82131952",
+      "jurisdiction": "Isle of Man",
+      "linked_to": "Isle of Man",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.159827"
+    },
+    {
+      "entity_name": "Appleby London Holdings I Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82020490",
+      "jurisdiction": "Isle of Man",
+      "linked_to": "Isle of Man",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.159873"
+    },
+    {
+      "entity_name": "Appleby London Holdings II Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82020491",
+      "jurisdiction": "Isle of Man",
+      "linked_to": "Isle of Man",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.159921"
+    },
+    {
+      "entity_name": "Prime London Holdings 11 Ltd",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82015609",
+      "jurisdiction": "Jersey",
+      "linked_to": "Jersey",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.159969"
+    },
+    {
+      "entity_name": "The London & Country Employee Trust",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82022083",
+      "jurisdiction": "Jersey",
+      "linked_to": "Jersey",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.160016"
+    },
+    {
+      "entity_name": "London & Amsterdam Trust Company Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82007050",
+      "jurisdiction": "Cayman Islands",
+      "linked_to": "Cayman Islands",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.160064"
+    },
+    {
+      "entity_name": "London Mining (Middle East) Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82009927",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "British Virgin Islands",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.160111"
+    },
+    {
+      "entity_name": "SUN ALLIANCE & LONDON INSURANCE PLC.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/85011907",
+      "jurisdiction": "Aruba",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.160158"
+    },
+    {
+      "entity_name": "LONDON INVESTMENT AVV (I.L.)",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/85017449",
+      "jurisdiction": "Aruba",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.160209"
+    },
+    {
+      "entity_name": "LONDON & BAHAMAS INVESTMENT CO LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/30008414",
+      "jurisdiction": "Bahamas",
+      "linked_to": "Bahamas",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.160256"
+    },
+    {
+      "entity_name": "JOHN STEPHEN OF LONDON LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/30010548",
+      "jurisdiction": "Bahamas",
+      "linked_to": "Bahamas",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.160304"
+    },
+    {
+      "entity_name": "LONDON (BAHAMAS) TRADING COMPANY LTD",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/30022082",
+      "jurisdiction": "Bahamas",
+      "linked_to": "Bahamas",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.160352"
+    },
+    {
+      "entity_name": "LONDON UNITED INVESTMENTS(BARBADOS) LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/100301373",
+      "jurisdiction": "Barbados",
+      "linked_to": "Barbados",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.160398"
+    },
+    {
+      "entity_name": "LONDON LIFE INTERNATIONAL REINSURANCE CORPORATION",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/100905775",
+      "jurisdiction": "Barbados",
+      "linked_to": "Barbados",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.160445"
+    },
+    {
+      "entity_name": "LONDON & CAPITAL FINANCIAL PRODUCTS LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/101724284",
+      "jurisdiction": "Barbados",
+      "linked_to": "Barbados",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.160491"
+    },
+    {
+      "entity_name": "LONDON CAPITAL TRUST (BARBADOS) LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/101726471",
+      "jurisdiction": "Barbados",
+      "linked_to": "Barbados",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.160539"
+    },
+    {
+      "entity_name": "LONDON AND CAPITAL CARIBBEAN LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/101740084",
+      "jurisdiction": "Barbados",
+      "linked_to": "Barbados",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.160586"
+    },
+    {
+      "entity_name": "THE LONDON LEASING CO. LTD",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200105854",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.160633"
+    },
+    {
+      "entity_name": "LONDON TRUST & FIDUCIARY COMPANY LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200118350",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.160680"
+    },
+    {
+      "entity_name": "HERITAGE TRUST OF LONDON LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200121791",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.160727"
+    },
+    {
+      "entity_name": "EAST LONDON MARINE INVESTMENTS LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200122712",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.160785"
+    },
+    {
+      "entity_name": "HUNT'S OF LONDON REINSURANCE LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200123557",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.160833"
+    },
+    {
+      "entity_name": "COUGHLIN OF LONDON REINSURANCE, LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200130408",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.160880"
+    },
+    {
+      "entity_name": "LONDON BUSINESS SERVICES CARIBBEAN LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200143757",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.160926"
+    },
+    {
+      "entity_name": "London Capital Asset Allocation Inc.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200144071",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.160974"
+    },
+    {
+      "entity_name": "LONDON GLOBE WALK, L.L.C.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200505280",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.161023"
+    },
+    {
+      "entity_name": "LONDON CAPITAL PARTNERS MALTA LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/55048662",
+      "jurisdiction": "Malta",
+      "linked_to": "Malta",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.161070"
+    },
+    {
+      "entity_name": "LONDON SENATOR (M) SHIPPING LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/55051927",
+      "jurisdiction": "Malta",
+      "linked_to": "Malta",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.161119"
+    },
+    {
+      "entity_name": "LONDON AND SCOTTISH INVESTMENTS LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/55052644",
+      "jurisdiction": "Malta",
+      "linked_to": "Malta",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.161166"
+    },
+    {
+      "entity_name": "LONDON AND GENERAL INTERNATIONAL HOLDINGS LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10070682",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Gibraltar",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.161213"
+    },
+    {
+      "entity_name": "LONDON FINANCIAL HOUSE ABRAMSON & GORSKI LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10072838",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Switzerland",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:07.161263"
+    },
+    {
+      "entity_name": "NORTH WEST LONDON UNIVERSITY S.A.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10006080",
+      "jurisdiction": "Panama",
+      "linked_to": "Isle of Man",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.698694"
+    },
+    {
+      "entity_name": "PT PP London Sumatra Indonesia, Tbk",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/186109",
+      "jurisdiction": "Not identified",
+      "linked_to": "Not identified",
+      "data_from": "Offshore Leaks",
+      "data_from_url": "https://www.icij.org/investigations/offshore",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.698762"
+    },
+    {
+      "entity_name": "Luckas Vaga Shipping Co. (London) Inc.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/230237",
+      "jurisdiction": "Not identified",
+      "linked_to": "United Kingdom, British Virgin Islands",
+      "data_from": "Offshore Leaks",
+      "data_from_url": "https://www.icij.org/investigations/offshore",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.698815"
+    },
+    {
+      "entity_name": "FOUR MORE LONDON EIGHT A LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128377",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.698867"
+    },
+    {
+      "entity_name": "FOUR MORE LONDON NINE A LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128387",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.698915"
+    },
+    {
+      "entity_name": "TWO MORE LONDON RETAIL A LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128393",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.698964"
+    },
+    {
+      "entity_name": "TWO MORE LONDON HEALTH CLUB LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128395",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.699011"
+    },
+    {
+      "entity_name": "FOUR MORE LONDON ONE A LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128409",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.699060"
+    },
+    {
+      "entity_name": "FOUR MORE LONDON TWO A LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128410",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.699108"
+    },
+    {
+      "entity_name": "TWO MORE LONDON RETAIL B LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128398",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.699155"
+    },
+    {
+      "entity_name": "FOUR MORE LONDON SEVEN B LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128399",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.699204"
+    },
+    {
+      "entity_name": "FOUR MORE LONDON EIGHT B LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128400",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.699252"
+    },
+    {
+      "entity_name": "FOUR MORE LONDON NINE B LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128401",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.699300"
+    },
+    {
+      "entity_name": "FOUR MORE LONDON ONE B LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128402",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.699347"
+    },
+    {
+      "entity_name": "FOUR MORE LONDON TWO B LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128403",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.699393"
+    },
+    {
+      "entity_name": "FOUR MORE LONDON THREE B LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128404",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.699440"
+    },
+    {
+      "entity_name": "FOUR MORE LONDON FOUR B LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128405",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.699487"
+    },
+    {
+      "entity_name": "FOUR MORE LONDON FIVE B LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128406",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.699540"
+    },
+    {
+      "entity_name": "FOUR MORE LONDON SIX B LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128407",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.699648"
+    },
+    {
+      "entity_name": "FOUR MORE LONDON GROUND A LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128408",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.699711"
+    },
+    {
+      "entity_name": "FOUR MORE LONDON THREE A LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128411",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.699763"
+    },
+    {
+      "entity_name": "FOUR MORE LONDON GROUND B LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128415",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.699814"
+    },
+    {
+      "entity_name": "THREE MORE LONDON GROUND FLOOR LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128417",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.699863"
+    },
+    {
+      "entity_name": "FOUR MORE LONDON SEVEN A LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128422",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.699911"
+    },
+    {
+      "entity_name": "FOUR MORE LONDON FIVE A LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128424",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.699966"
+    },
+    {
+      "entity_name": "FOUR MORE LONDON SIX A LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128425",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.700015"
+    },
+    {
+      "entity_name": "FOUR MORE LONDON FOUR A LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/20128426",
+      "jurisdiction": "Bahamas",
+      "linked_to": "N/A",
+      "data_from": "Bahamas Leaks",
+      "data_from_url": "https://www.icij.org/offshore/former-eu-official-among-politicians-named-new-leak-offshore-files-bahamas",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.700064"
+    },
+    {
+      "entity_name": "Creation London Residential IoM PCC Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82010697",
+      "jurisdiction": "Isle of Man",
+      "linked_to": "Isle of Man",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.700113"
+    },
+    {
+      "entity_name": "London and Amsterdam Trust Company Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82010839",
+      "jurisdiction": "Cayman Islands",
+      "linked_to": "Cayman Islands",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.700161"
+    },
+    {
+      "entity_name": "WANDER (LONDON) OF THE BAHAMAS LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/30005172",
+      "jurisdiction": "Bahamas",
+      "linked_to": "Bahamas",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.700209"
+    },
+    {
+      "entity_name": "LONDON LIFE AND CASUALTY REINSURANCE CORPORATION",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/100905777",
+      "jurisdiction": "Barbados",
+      "linked_to": "Barbados",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.700257"
+    },
+    {
+      "entity_name": "LONDON LIFE AND CASUALTY REINSURANCE CORPORATION",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/102119243",
+      "jurisdiction": "Barbados",
+      "linked_to": "Barbados",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.700305"
+    },
+    {
+      "entity_name": "LONDON LIFE AND CASUALTY (BARBADOS) CORPORATION",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/102124189",
+      "jurisdiction": "Barbados",
+      "linked_to": "Barbados",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.700352"
+    },
+    {
+      "entity_name": "THE AMERICAN UNIVERSITY OF LONDON INC.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200115515",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.700399"
+    },
+    {
+      "entity_name": "LONDON SCHOOL OF COMMERCE, MALTA LTD",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/55058415",
+      "jurisdiction": "Malta",
+      "linked_to": "Malta",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.700446"
+    },
+    {
+      "entity_name": "City of London Dental School Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/55067921",
+      "jurisdiction": "Malta",
+      "linked_to": "Malta",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.700494"
+    },
+    {
+      "entity_name": "Seventy Eight St. James's Street London Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10204186",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Guernsey",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.700541"
+    },
+    {
+      "entity_name": "Canadian Imperial Bank of Commerce (London Branch)",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82044217",
+      "jurisdiction": "N/A",
+      "linked_to": "United Kingdom",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.700588"
+    },
+    {
+      "entity_name": "Bank of New York Mellon, London Branch",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82033106",
+      "jurisdiction": "N/A",
+      "linked_to": "United Kingdom",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.700635"
+    },
+    {
+      "entity_name": "London Mining (West Africa) (No. 1) Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82014060",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "British Virgin Islands",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.700682"
+    },
+    {
+      "entity_name": "London Mining (West Africa) (No. 2) Limited",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/82014061",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "British Virgin Islands",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.700729"
+    },
+    {
+      "entity_name": "INVESTMENT CORPORATION OF LONDON & NEW YORK LTD",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/30007833",
+      "jurisdiction": "Bahamas",
+      "linked_to": "Bahamas",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.700777"
+    },
+    {
+      "entity_name": "THE NEW LONDON EQUITY ASSURANCE COMPANY LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/30012206",
+      "jurisdiction": "Bahamas",
+      "linked_to": "Bahamas",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.700824"
+    },
+    {
+      "entity_name": "LONDON AND WALES INSURANCE COMPANY (BAHAMAS) LTD",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/30015906",
+      "jurisdiction": "Bahamas",
+      "linked_to": "Bahamas",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.700874"
+    },
+    {
+      "entity_name": "LONDON AND WALES INSURANCE INVESTMENT CO LTD",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/30016112",
+      "jurisdiction": "Bahamas",
+      "linked_to": "Bahamas",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.700922"
+    },
+    {
+      "entity_name": "BCP LONDON COMMERCIAL PROPERTY FUND 3 LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/101726084",
+      "jurisdiction": "Barbados",
+      "linked_to": "Barbados",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.700970"
+    },
+    {
+      "entity_name": "GALE THEATRE OF LONDON AND BARBADOS INC.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/101827728",
+      "jurisdiction": "Barbados",
+      "linked_to": "Barbados",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.701017"
+    },
+    {
+      "entity_name": "LONDON & ST ANDREWS DEVELOPMENT & INVESTMENT COMPANY LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/200121915",
+      "jurisdiction": "Saint Kitts and Nevis",
+      "linked_to": "N/A",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.701064"
+    },
+    {
+      "entity_name": "LONDON & COUNTY BANK (MALTA) LIMITED ( D 234 )",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/55009879",
+      "jurisdiction": "Malta",
+      "linked_to": "Malta",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.701111"
+    },
+    {
+      "entity_name": "QUEEN MARY UNIVERSITY OF LONDON - MALTA LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/55065654",
+      "jurisdiction": "Malta",
+      "linked_to": "Malta",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.701158"
+    },
+    {
+      "entity_name": "QUEEN MARY UNIVERSITY OF LONDON HOLDINGS LIMITED",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/55068055",
+      "jurisdiction": "Malta",
+      "linked_to": "Malta",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.701204"
+    },
+    {
+      "entity_name": "London Eye Limited [SAN MICHELLE DI PAGANA LTD.",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/10122415",
+      "jurisdiction": "British Virgin Islands",
+      "linked_to": "Gibraltar",
+      "data_from": "Panama Papers",
+      "data_from_url": "https://www.icij.org/investigations/panama-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.701251"
+    },
+    {
+      "entity_name": "LONDON-NEW YORK & PARIS INVEST FEDERATION LTD, THE",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/30008269",
+      "jurisdiction": "Bahamas",
+      "linked_to": "Bahamas",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.701308"
+    },
+    {
+      "entity_name": "LONDON AND SEVEN SEAS MUTUAL P & I ASSOCIATION LTD",
+      "entity_url": "https://offshoreleaks.icij.org/nodes/30016103",
+      "jurisdiction": "Bahamas",
+      "linked_to": "Bahamas",
+      "data_from": "Paradise Papers",
+      "data_from_url": "https://www.icij.org/investigations/paradise-papers",
+      "search_query": "London",
+      "scraped_at": "2026-01-01T13:30:20.701357"
+    }
+  ]
+}
