@@ -1,0 +1,670 @@
+{
+  "info": {
+    "name": "Financial Risk Entities API",
+    "description": "Colección de Postman para el API de búsqueda de entidades en listas de alto riesgo financiero.\n\n## Fuentes de datos:\n- OFAC (US Treasury Sanctions)\n- ICIJ Offshore Leaks Database\n- World Bank Debarred Firms\n\n## Autenticación:\nTodas las solicitudes requieren un API Key en el header `X-API-Key`.\n\nAPI Keys de prueba:\n- `demo-api-key-12345`\n- `test-api-key-67890`\n- `prod-api-key-abcdef`\n\n## Rate Limiting:\nMáximo 20 solicitudes por minuto por API Key.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "12345678"
+  },
+  "item": [
+    {
+      "name": "General",
+      "item": [
+        {
+          "name": "Health Check",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/health",
+              "host": ["{{base_url}}"],
+              "path": ["health"]
+            },
+            "description": "Verifica el estado del servicio. No requiere autenticación."
+          },
+          "response": []
+        },
+        {
+          "name": "Root - API Info",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/",
+              "host": ["{{base_url}}"],
+              "path": [""]
+            },
+            "description": "Obtiene información general del API y endpoints disponibles."
+          },
+          "response": []
+        },
+        {
+          "name": "Rate Limit Status",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{api_key}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "X-API-Key",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/v1/rate-limit",
+              "host": ["{{base_url}}"],
+              "path": ["api", "v1", "rate-limit"]
+            },
+            "description": "Consulta el estado actual del rate limit para tu API key."
+          },
+          "response": []
+        }
+      ],
+      "description": "Endpoints generales del API"
+    },
+    {
+      "name": "OFAC Search",
+      "item": [
+        {
+          "name": "Search OFAC - London",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{api_key}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "X-API-Key",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"entity_name\": \"London\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/v1/search/ofac",
+              "host": ["{{base_url}}"],
+              "path": ["api", "v1", "search", "ofac"]
+            },
+            "description": "Busca entidades en la lista de sanciones OFAC del Tesoro de EE.UU.\n\n**Atributos retornados:**\n- name: Nombre de la entidad\n- address: Dirección\n- type: Tipo de entidad\n- programs: Programas de sanción\n- list: Lista (ej: SDN)\n- score: Score de coincidencia"
+          },
+          "response": []
+        },
+        {
+          "name": "Search OFAC - Venezuela",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{api_key}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "X-API-Key",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"entity_name\": \"Venezuela\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/v1/search/ofac",
+              "host": ["{{base_url}}"],
+              "path": ["api", "v1", "search", "ofac"]
+            },
+            "description": "Ejemplo de búsqueda por país en OFAC."
+          },
+          "response": []
+        },
+        {
+          "name": "Search OFAC - Iran",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{api_key}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "X-API-Key",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"entity_name\": \"Iran\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/v1/search/ofac",
+              "host": ["{{base_url}}"],
+              "path": ["api", "v1", "search", "ofac"]
+            },
+            "description": "Búsqueda de entidades relacionadas con Irán."
+          },
+          "response": []
+        }
+      ],
+      "description": "Búsquedas en la lista de sanciones OFAC"
+    },
+    {
+      "name": "Offshore Leaks Search",
+      "item": [
+        {
+          "name": "Search Offshore Leaks - Panama",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{api_key}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "X-API-Key",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"entity_name\": \"Panama\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/v1/search/offshore-leaks",
+              "host": ["{{base_url}}"],
+              "path": ["api", "v1", "search", "offshore-leaks"]
+            },
+            "description": "Busca entidades en la base de datos ICIJ Offshore Leaks.\n\n**Atributos retornados:**\n- entity_name: Nombre de la entidad\n- entity_url: URL del detalle\n- jurisdiction: Jurisdicción\n- linked_to: Entidades vinculadas\n- data_from: Fuente de datos (ej: Panama Papers, Paradise Papers)"
+          },
+          "response": []
+        },
+        {
+          "name": "Search Offshore Leaks - London",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{api_key}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "X-API-Key",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"entity_name\": \"London\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/v1/search/offshore-leaks",
+              "host": ["{{base_url}}"],
+              "path": ["api", "v1", "search", "offshore-leaks"]
+            },
+            "description": "Búsqueda de entidades offshore relacionadas con Londres."
+          },
+          "response": []
+        },
+        {
+          "name": "Search Offshore Leaks - Foundation",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{api_key}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "X-API-Key",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"entity_name\": \"Foundation\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/v1/search/offshore-leaks",
+              "host": ["{{base_url}}"],
+              "path": ["api", "v1", "search", "offshore-leaks"]
+            },
+            "description": "Búsqueda de fundaciones en bases de datos offshore."
+          },
+          "response": []
+        }
+      ],
+      "description": "Búsquedas en ICIJ Offshore Leaks Database"
+    },
+    {
+      "name": "World Bank Search",
+      "item": [
+        {
+          "name": "Search World Bank - China",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{api_key}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "X-API-Key",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"entity_name\": \"China\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/v1/search/world-bank",
+              "host": ["{{base_url}}"],
+              "path": ["api", "v1", "search", "world-bank"]
+            },
+            "description": "Busca empresas sancionadas por el Banco Mundial.\n\n**Atributos retornados:**\n- firm_name: Nombre de la empresa\n- address: Dirección\n- country: País\n- from_date: Fecha de inicio del período de inelegibilidad\n- to_date: Fecha de fin del período de inelegibilidad\n- grounds: Motivos de la sanción"
+          },
+          "response": []
+        },
+        {
+          "name": "Search World Bank - Construction",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{api_key}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "X-API-Key",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"entity_name\": \"Construction\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/v1/search/world-bank",
+              "host": ["{{base_url}}"],
+              "path": ["api", "v1", "search", "world-bank"]
+            },
+            "description": "Búsqueda de empresas de construcción sancionadas."
+          },
+          "response": []
+        },
+        {
+          "name": "Search World Bank - Technology",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{api_key}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "X-API-Key",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"entity_name\": \"Technology\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/v1/search/world-bank",
+              "host": ["{{base_url}}"],
+              "path": ["api", "v1", "search", "world-bank"]
+            },
+            "description": "Búsqueda de empresas tecnológicas sancionadas."
+          },
+          "response": []
+        }
+      ],
+      "description": "Búsquedas en World Bank Debarred Firms"
+    },
+    {
+      "name": "Multi-Source Search",
+      "item": [
+        {
+          "name": "Search All Sources - London",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{api_key}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "X-API-Key",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"entity_name\": \"London\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/v1/search/all",
+              "host": ["{{base_url}}"],
+              "path": ["api", "v1", "search", "all"]
+            },
+            "description": "Busca simultáneamente en las tres fuentes de datos:\n- OFAC\n- ICIJ Offshore Leaks\n- World Bank Debarred Firms\n\nRetorna resultados agregados de todas las fuentes."
+          },
+          "response": []
+        },
+        {
+          "name": "Search All Sources - Venezuela",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{api_key}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "X-API-Key",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"entity_name\": \"Venezuela\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/v1/search/all",
+              "host": ["{{base_url}}"],
+              "path": ["api", "v1", "search", "all"]
+            },
+            "description": "Búsqueda multi-fuente para Venezuela."
+          },
+          "response": []
+        },
+        {
+          "name": "Search All Sources - China",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{api_key}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "X-API-Key",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"entity_name\": \"China\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/v1/search/all",
+              "host": ["{{base_url}}"],
+              "path": ["api", "v1", "search", "all"]
+            },
+            "description": "Búsqueda multi-fuente para China."
+          },
+          "response": []
+        }
+      ],
+      "description": "Búsquedas simultáneas en todas las fuentes"
+    },
+    {
+      "name": "Error Examples",
+      "item": [
+        {
+          "name": "Error - No API Key",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"entity_name\": \"Test\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/v1/search/ofac",
+              "host": ["{{base_url}}"],
+              "path": ["api", "v1", "search", "ofac"]
+            },
+            "description": "Ejemplo de error cuando no se proporciona API Key.\n\nRespuesta esperada: 401 Unauthorized"
+          },
+          "response": []
+        },
+        {
+          "name": "Error - Invalid API Key",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "invalid-key-12345",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "X-API-Key",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"entity_name\": \"Test\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/v1/search/ofac",
+              "host": ["{{base_url}}"],
+              "path": ["api", "v1", "search", "ofac"]
+            },
+            "description": "Ejemplo de error con API Key inválida.\n\nRespuesta esperada: 403 Forbidden"
+          },
+          "response": []
+        },
+        {
+          "name": "Error - Empty Entity Name",
+          "request": {
+            "auth": {
+              "type": "apikey",
+              "apikey": [
+                {
+                  "key": "value",
+                  "value": "{{api_key}}",
+                  "type": "string"
+                },
+                {
+                  "key": "key",
+                  "value": "X-API-Key",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"entity_name\": \"\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/v1/search/ofac",
+              "host": ["{{base_url}}"],
+              "path": ["api", "v1", "search", "ofac"]
+            },
+            "description": "Ejemplo de error con nombre de entidad vacío.\n\nRespuesta esperada: 422 Validation Error"
+          },
+          "response": []
+        }
+      ],
+      "description": "Ejemplos de errores y validaciones"
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8000",
+      "type": "string"
+    },
+    {
+      "key": "api_key",
+      "value": "demo-api-key-12345",
+      "type": "string"
+    }
+  ]
+}
